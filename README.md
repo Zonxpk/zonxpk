@@ -27,6 +27,7 @@
 ### Featured work
 
 - **[DMMS](https://zonxpk.github.io)** — connected operations board for spatial decisions, automation, and field work at branch scale
+- **[empeo](https://zonxpk.github.io/performance-management)** — an attempt to turn a 360° review into a manager decision report
 - **[ThaiMart](https://zonxpk.github.io/thaimart/)** — marketplace flywheel prototype: SmartRewards, LocalPick, VendorExpress
 - **[EduSight](https://zonxpk.github.io/edusight/)** — cognitive-replay diagnostic for coding classes
 
