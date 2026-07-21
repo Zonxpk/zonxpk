@@ -6,7 +6,7 @@
 
 🔗 [Portfolio](https://zonxpk.github.io) · [LinkedIn](https://www.linkedin.com/in/zonpk/) · 📫 pakawat.zon@gmail.com
 
-![Pakawat Smutkun](preview.webp)
+![Pakawat Smutkun](<img width="1200" height="577" alt="preview" src="https://github.com/user-attachments/assets/f9c990b2-2cd6-43b3-8ae6-40fadcff0174" />)
 
 ---
 
