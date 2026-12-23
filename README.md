@@ -1,3 +1,16 @@
+<p align="center">
+<a href="https://space-twin.vercel.app"><picture>
+<source media="(prefers-reduced-motion: reduce) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="art/plan-narrow-dark-still.svg">
+<source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="art/plan-narrow-light-still.svg">
+<source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="art/plan-wide-dark-still.svg">
+<source media="(prefers-reduced-motion: reduce)" srcset="art/plan-wide-light-still.svg">
+<source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="art/plan-narrow-dark.svg">
+<source media="(max-width: 900px)" srcset="art/plan-narrow-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="art/plan-wide-dark.svg">
+<img src="art/plan-wide-light.svg" width="100%" alt="I make scattered work easy to act on. A floor plan where each room is a project: Space Twin, DMMS, empeo, ThaiMart and EduSight. One empty room reads: Open to new roles. Space Twin is selected and the picture links to it.">
+</picture></a>
+</p>
+
 # Hi, I'm Pakawat Smutkun 👋
 
 **Technical Product Owner & Full-Stack Developer** · Bangkok, Thailand
@@ -6,10 +19,17 @@
 
 🔗 [Portfolio](https://zonxpk.github.io) · [LinkedIn](https://www.linkedin.com/in/zonpk/) · 📫 pakawat.zon@gmail.com
 
-<img width="1658" height="798" alt="Screenshot 2569-07-22 at 00 43 14" src="https://github.com/user-attachments/assets/9aa04199-25c1-4af2-b956-164920e9ac09" />
+### Featured work
 
+**[<img src="art/room-space-twin.svg" width="20" alt="">Space Twin](https://space-twin.vercel.app)** — measures every shop on a scanned mall plan, then checks it against what you bill. [Try the demo](https://space-twin.vercel.app/demo). A prototype: the mall and its tenants are invented.
 
----
+**[<img src="art/room-dmms.svg" width="20" alt="">DMMS](https://zonxpk.github.io)** — connected operations board for spatial decisions, automation, and field work at branch scale
+
+**[<img src="art/room-empeo.svg" width="20" alt="">empeo](https://zonxpk.github.io/performance-management)** — an attempt to turn a 360° review into a manager decision report
+
+**[<img src="art/room-thaimart.svg" width="20" alt="">ThaiMart](https://zonxpk.github.io/thaimart/)** — marketplace flywheel prototype: SmartRewards, LocalPick, VendorExpress
+
+**[<img src="art/room-edusight.svg" width="20" alt="">EduSight](https://zonxpk.github.io/edusight/)** — cognitive-replay diagnostic for coding classes
 
 ### What I build
 
@@ -24,13 +44,6 @@
 `Node.js` `NestJS` `Express` `Go` `Python` `PHP` `SQL`
 `React Query` `Zustand` `XState` `Jest` `Vitest`
 `GCP` `AWS` `Docker` `Firebase` `n8n` `LINE OA` · AI integration
-
-### Featured work
-
-- **[DMMS](https://zonxpk.github.io)** — connected operations board for spatial decisions, automation, and field work at branch scale
-- **[empeo](https://zonxpk.github.io/performance-management)** — an attempt to turn a 360° review into a manager decision report
-- **[ThaiMart](https://zonxpk.github.io/thaimart/)** — marketplace flywheel prototype: SmartRewards, LocalPick, VendorExpress
-- **[EduSight](https://zonxpk.github.io/edusight/)** — cognitive-replay diagnostic for coding classes
 
 ---
 
