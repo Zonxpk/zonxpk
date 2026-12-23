@@ -78,9 +78,9 @@ def glow(L, strength, scale=1.5):
     rgb = np.ones((h, w, 3)) * hex3("#f3cfee")
     mid = (py0 + py1) / 2
     for c, cx, cy, rx, ry in [
-        ("#ffb27a", 0.04 * W, mid + 40, 0.42 * W, 300),
-        ("#86b4ff", 0.97 * W, py1 + 10, 0.32 * W, 210),
-        ("#a396ff", 0.96 * W, mid + 10, 0.42 * W, 300),
+        ("#ffb27a", 0.04 * W, mid + 70, 0.42 * W, 360),
+        ("#86b4ff", 0.97 * W, py1 + 10, 0.36 * W, 230),
+        ("#a396ff", 0.96 * W, mid + 30, 0.42 * W, 340),
     ]:
         d = np.hypot((x - cx) / rx, (y - cy) / ry)
         a = (1 - ramp(d, 0.2, 1))[..., None]
@@ -89,9 +89,9 @@ def glow(L, strength, scale=1.5):
     base = rgb / 255
     over = np.where(base < 0.5, 2 * base * noise, 1 - 2 * (1 - base) * (1 - noise))
     rgb = 255 * (base * 0.55 + over * 0.45)
-    top = py0 - 20
-    d = (np.abs(x / W * 2 - 1) ** 4 + np.abs((y - top) / (H - top) * 2 - 1) ** 4) ** (1 / 4)
-    alpha = (1 - ramp(d, L["fade"], 1)) * ramp(y, py0 - 20, py0 + 150)
+    top = py0 - 60
+    d = (np.abs(x / W * 2 - 1) ** 5 + np.abs((y - top) / (H - top) * 2 - 1) ** 5) ** (1 / 5)
+    alpha = (1 - ramp(d, L["fade"], 1)) * ramp(y, py0 - 40, py0 + 110)
     return Image.fromarray(np.dstack([rgb, 255 * alpha * strength]).clip(0, 255).astype("uint8"), "RGBA")
 
 
@@ -127,7 +127,7 @@ def glass(L, bg):
 
 
 WIDE = dict(
-    size=(846, 652), fade=0.74, paper=(58, 226, 788, 606), walls=(76, 244, 770, 588),
+    size=(846, 716), fade=0.74, paper=(58, 226, 788, 606), walls=(76, 244, 770, 588),
     head=(["I make scattered work", "easy to act on."], 76, 72), sub=(["Floor plans, reports, workflows and field teams in one reliable product."], 19, 190),
     hall=(410, 454), start=224, name=21, note=15, chamfer=34, label_y=432,
     rooms=[
